@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Связаться со мной</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #007BA0;
+            color: #333;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #DDEBFF;
+            box-shadow: 0 6px 20px rgba(0, 123, 160, 0.15);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #007BA0;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+
+        }
+
+        .header h1 {
+            font-size: 28px;
+        }
+
+        .content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .contact-item {
+            margin-bottom: 24px;
+        }
+
+        .contact-item h2 {
+            color: #007BA0;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #007BA0;
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-size: 18px;
+            transition: background 0.3s;
+            width: 100%;
+            max-width: 320px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+        }
+
+        .btn:hover {
+            background: #005f80;
+        }
+
+        .btn-phone {
+            background: #2e8b57; /* зелёный для телефона */
+        }
+
+        .btn-phone:hover {
+            background: #226e43;
+        }
+
+        .btn-vk {
+            background: #4c75a8; /* синий ВК */
+        }
+
+        .btn-vk:hover {
+            background: #3a5a80;
+        }
+
+        .btn-poll {
+            background: #ff6b6b; /* нежно-красный для опроса */
+        }
+
+        .btn-poll:hover {
+            background: #e55a5a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Связаться со мной</h1>
+        </div>
+
+        <div class="content">
+            <div class="contact-item">
+                <h2>Телефон</h2>
+                <a href="tel:+79655190029" class="btn btn-phone">+7 (965) 519-00-29</a>
+            </div>
+
+            <div class="contact-item">
+                <h2>ВКонтакте</h2>
+                <a href="https://vk.com/id624147509" target="_blank" class="btn btn-vk">Написать в VK</a>
+            </div>
+
+            <div class="contact-item">
+                <h2>Пройти опрос</h2>
+                <a href="https://quick.apkpro.ru/poll/142474" target="_blank" class="btn btn-poll">Перейти к опросу</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

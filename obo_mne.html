@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #007BA0;
+            color: #333;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #DDEBFF;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 123, 160, 0.15);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #007BA0;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .content h2 {
+            color: #007BA0;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .content p {
+            margin-bottom: 16px;
+            font-size: 17px;
+        }
+
+        .photos {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 30px;
+            align-items: center;
+        }
+
+        .photo-row {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .vertical-photo {
+            width: 250px;
+            height: auto;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .horizontal-photo-wrapper {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .horizontal-photo {
+            width: 500px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content">
+            <h2>Обо мне</h2>
+            <p>
+                Доброго времени суток! ✨
+            </p>
+            <p>
+                Я живу в большой и дружной семье, где есть старший брат и двое младших — братик и сестричка.
+                Это создает уникальную атмосферу, полную поддержки и веселья.
+            </p>
+            <p>
+                В данный момент я обучаюсь в «Камышловском педагогическом колледже», где изучаю специальность учителя начальных классов.
+            </p>
+            <p>
+                На протяжении шести лет я занимаюсь аквагримом, и это увлечение стало для меня настоящей страстью.
+                Моё творчество не ограничивается только аквагримом — я также рисую на одежде и создаю различные художественные работы.
+            </p>
+            <p>
+                Я всегда стремлюсь быть творческим человеком и активно вношу свой вклад в окружающую меня жизнь.
+            </p>
+
+            <div class="photos">
+                <div class="photo-row">
+                    <img src="f1.jpg" alt="Фото 1" class="vertical-photo">
+                    <img src="f2.jpg" alt="Фото 2" class="vertical-photo">
+                </div>
+                <div class="horizontal-photo-wrapper">
+                    <img src="f3.jpg" alt="Горизонтальное фото" class="horizontal-photo">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

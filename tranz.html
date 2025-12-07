@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Исправлено: убраны пробелы в ссылке -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Сайт</title>
+    <link rel="stylesheet" href="tranz.css">
+</head>
+<body>
+    <header class="floating-header">
+        <div class="left-section">
+            <img src="logo.png" alt="Logo" class="logo">
+            <span class="logo-text">GoldenScore</span>
+        </div>
+        <div class="nav-buttons">
+            <a href="#" class="nav-button">О нас</a>
+            <a href="#" class="nav-button middle-button">TelegramBot</a>
+            <a href="#" class="nav-button">Поддержка</a>
+        </div>
+        <a href="#" class="exit-button">Выйти</a>
+    </header>
+
+    <div class="sidebar-links">
+        <div class="vertical-bar"></div>
+        <div class="links-column">
+            <a href="#" class="side-link">Мои транзакции</a>
+            <a href="#" class="side-link">Все категории</a>
+            <a href="#" class="s1-link">Периодические транзакции</a>
+        </div>
+    </div>
+
+    <!-- Карточка с таблицей (скрыта по умолчанию) -->
+    <div class="transactions-card" style="display: none;">
+        <div class="table-header">
+            <div class="sort-label">Сортировка по:</div>
+            <div class="sort-options">
+                <span class="sort-item" data-sort="date">дата списания ▼</span>
+                <span class="sort-item" data-sort="amount">сумме ▲</span>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="transactions-list">
+            <div class="transaction-row" data-date="2025-03-23" data-amount="-399">
+                <div class="col icon">★</div>
+                <div class="col name">ЯндексПлюс</div>
+                <div class="col amount red">-399 ₽</div>
+                <div class="col date">23.03.2025</div>
+            </div>
+            <div class="transaction-row" data-date="2025-03-23" data-amount="-399">
+                <div class="col icon">★</div>
+                <div class="col name">ЯндексПлюс</div>
+                <div class="col amount red">-399 ₽</div>
+                <div class="col date">23.03.2025</div>
+            </div>
+            <div class="transaction-row" data-date="2025-03-23" data-amount="-399">
+                <div class="col icon">★</div>
+                <div class="col name">ЯндексПлюс</div>
+                <div class="col amount red">-399 ₽</div>
+                <div class="col date">23.03.2025</div>
+            </div>
+            <div class="transaction-row" data-date="2025-03-23" data-amount="-399">
+                <div class="col icon">★</div>
+                <div class="col name">ЯндексПлюс</div>
+                <div class="col amount red">-399 ₽</div>
+                <div class="col date">23.03.2025</div>
+            </div>
+        </div>
+
+        
+    </div> <!-- ЗАКРЫВАЮЩИЙ ТЕГ КАРТОЧКИ -->
+
+    <footer class="floating-footer"> 
+        <div class="team-info">
+            <div class="team-title">Наша команда:</div>
+            <div class="team-columns">
+                <div class="team-col">
+                    Богдан Шустик<br>
+                    Киреева Виктория<br>
+                    Клещев Данил
+                </div>
+                <div class="team-col">
+                    Трапп Алиса<br>
+                    Кузнецов Егор
+                </div>
+            </div>
+        </div>
+        <img src="logo.png" alt="Logo" class="footer-logo">
+        <div class="unit">ЮНИТ</div>
+    </footer>
+
+    <!-- ПОДКЛЮЧЕНИЕ JS ПРАВИЛЬНО -->
+    <script src="tranz.js"></script>
+</body>
+</html>

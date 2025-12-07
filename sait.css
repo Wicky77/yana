@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #007BA0;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.floating-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #007BA0;
+    border-bottom: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    z-index: 1000;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+.logo-text {
+    color: white;
+    font-size: 16px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 30px;
+    position: fixed;
+    left: 1200px;
+    transform: translateX(-50%);
+
+}
+
+.nav-button {
+    padding: 8px 20px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    border: 2px solid white;
+}
+
+
+.exit-button {
+    padding: 8px 35px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.my_photo {
+    position: relative;
+    width: 200px;
+
+}
+
+.my_photo-image {
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    width: 250px;
+    height: auto;
+    border: 2px solid white;
+    border-radius:150px;
+}
+
+.text {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    opacity: 0.8;
+    position: fixed;
+    left: 170px;
+    top: 370px;
+}
+
+/* === КАРТОЧКА С ФИЛЬТРАМИ === */
+/* === КАРТОЧКА С ФИЛЬТРАМИ === */
+.card-container {
+    position: fixed;
+    width: 950px;
+    height: 500px; /* ← УБРАНО фиксированное значение */
+
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.7);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    color: white;
+    margin-top: 150px;
+    margin-left: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    overflow: hidden; /* или auto, если нужно скроллить */
+}
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 5px;
+    padding: 10px;
+}
+
+.card-section {
+    padding: 20px;
+}
+
+.card-section h3 {
+    color: #007BA0;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card-section p {
+    line-height: 1.6;
+    color: #555;
+}
+
+
+.btn {
+    background-color: #007BA0;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #005f80;
+}
+
+/* === ЛЕВОЕ МЕНЮ === */
+.sidebar-links {
+    font-family: 'Montserrat', sans-serif;
+    position: fixed;
+    top: 450px;
+    left: 90px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    z-index: 10;
+    color: white;
+}
+
+.vertical-bar {
+    width: 1px;
+    height: 200px;
+    background-color: white;
+    margin-top: -60px;
+}
+
+.links-column {
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+
+
+/* === ФУТЕР === */
+.floating-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #007BA0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.4);
+    z-index: 1000;
+}
+
+.footer-logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 40px;
+    z-index: 2;
+}
+
+.team-info {
+    position: absolute;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    opacity: 0.85;
+    line-height: 1.4;
+    z-index: 1;
+}
+
+.team-columns {
+    display: flex;
+    gap: 16px;
+}
+
+.team-col {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    opacity: 0.75;
+    line-height: 1.4;
+}

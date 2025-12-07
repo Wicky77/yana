@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё портфолио</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #007BA0;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #DDEBFF;
+            box-shadow: 0 6px 20px rgba(0, 123, 160, 0.15);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #007BA0;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 30px;
+        }
+
+        .portfolio-item h2 {
+            color: #007BA0;
+            margin-bottom: 16px;
+            font-size: 22px;
+        }
+
+        .portfolio-item p {
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        .photos {
+            margin-top: 20px;
+        }
+
+        .single-photo {
+            display: flex;
+            justify-content: center;
+        }
+
+        .single-photo img {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            display: block;
+        }
+
+        .photo-row {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .photo-row img {
+            width: 170px;
+            height: auto;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Моё портфолио</h1>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Учебные достижения -->
+            <div class="portfolio-item">
+                <h2>Учебные достижения</h2>
+                <p>
+                    В рамках недели профориентации мы принимали участие в конкурсе под названием <strong>«Учитель — профессия на все времена»</strong>, который проходил в формате виртуальной экскурсии. Наша команда состояла из четырех человек, и каждый из нас взял на себя определённые обязанности, что позволило нам эффективно работать вместе и создать интересный и информативный проект.
+                </p>
+                <p>
+                    Атмосфера конкурса была невероятно вдохновляющей — мы обменивались идеями, поддерживали друг друга и получали удовольствие от процесса.
+                </p>
+                <div class="photos">
+                    <div class="single-photo">
+                        <img src="p1.jpg" alt="Учебное достижение">
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <h2>Творческие</h2>
+                <p>
+                    22 октября наша группа получила <strong>2 место</strong> в смотре-конкурсе уголков.
+                </p>
+                <p>
+                    В рамках данного конкурса несколько человек из нашей группы, включая меня, объединились и с радостью обсуждали, где и что будет размещено, а также как мы организуем нашу презентацию. Мы активно делились идеями и находили креативные решения, что добавило веселья и энергии в процесс подготовки.
+                </p>
+                <div class="photos">
+                    <div class="single-photo">
+                        <img src="p2.jpg" alt="Творческое достижение">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Спортивные достижения -->
+            <div class="portfolio-item">
+                <h2>Спортивные</h2>
+                <p>
+                    Наша группа была удостоена <strong>диплома первой степени</strong> на туристическом слёте за великолепное выступление с песней, отличное оформление бивака, а также за активное участие в спортивных мероприятиях.
+                </p>
+                <p>
+                    9 октября мы, как дружная команда, отправились на осеннюю прогулку протяжённостью 21 километр. Однако по окончании маршрута выяснилось, что в процессе прогулки по лесу мы заблудились и в итоге прошли на целых 4 километра больше, чем планировали.
+                </p>
+                <div class="photos">
+                    <div class="photo-row">
+                        <img src="p3.jpg" alt="Спортивное достижение 1">
+                        <img src="p4.jpg" alt="Спортивное достижение 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

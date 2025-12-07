@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои работы</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #007BA0;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #DDEBFF;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 123, 160, 0.15);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .quote-section {
+            flex: 1;
+            min-width: 200px;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+
+
+        .quote {
+            position: relative;
+            background: white;
+            padding: 16px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            max-width: 220px;
+            z-index: 2;
+            font-style: italic;
+            font-size: 16px;
+            color: #007BA0;
+        }
+
+
+        .work-content {
+            flex: 2;
+            min-width: 300px;
+            padding: 30px;
+        }
+
+        .work-content h1 {
+            text-align: center;
+            color: #007BA0;
+            margin-bottom: 30px;
+            font-size: 26px;
+        }
+
+        .cards {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            color: #007BA0;
+            margin-bottom: 16px;
+            font-size: 20px;
+        }
+
+        .download-links {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: #007BA0;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #005f80;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .quote-section {
+                padding: 20px;
+            }
+
+            .quote-section::before {
+                display: none;
+            }
+
+            .quote {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="quote-section">
+            <div class="quote">
+                «Сильным, опытным становится педагог, который умеет анализировать свой труд» (В. А. Сухомлинский).
+            </div>
+        </div>
+
+        <!-- Основной контент -->
+        <div class="work-content">
+            <h1>Мои работы</h1>
+            <div class="cards">
+                <!-- Для детей -->
+                <div class="card">
+                    <h2>Для детей</h2>
+                    <div class="download-links">
+                        <a href="Памятка_Метель.pdf" class="btn" download>Скачать Памятка_Метель.pdf</a><br>
+                        <a href="Окружающий_мир_3_класс.pptx" class="btn" download>Скачать Окружающий_мир_3_класс.pptx</a><br>
+                        <a href="Математика 1 класс.pdf" class="btn" download>Скачать Математика 1 класс.pdf</a>
+                    </div>
+                </div>
+
+                <!-- Для учителей -->
+                <div class="card">
+                    <h2>Для учителей</h2>
+                    <div class="download-links">
+                        <a href="Доклад игровые технологии.docx" class="btn" download>Скачать Доклад игровые технологии.docx</a><br>
+                        <a href="Игровые технологии.pdf" class="btn" download>Скачать Игровые технологии.pdf</a><br>
+                        <a href="Единое содержание общего образования.ppt" class="btn" download>Скачать Единое содержание общего образования.ppt</a><br>
+                        <a href="История колледжа в лицах.pdf" class="btn" download>Скачать История колледжа в лицах.pdf</a><br>
+                        <a href="Мемориализация русско-турецких войн.pdf" class="btn" download>Скачать Мемориализация русско-турецких войн.pdf</a><br>
+                        <a href="Метод моделирования.pdf" class="btn" download>Скачать Метод моделирования.pdf</a>
+                        <a href="Современный учитель, каков он.pptx" class="btn" download>Скачать Современный учитель, каков он.pptx</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
